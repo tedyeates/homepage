@@ -39,9 +39,9 @@
 			<li>Drafts are never sent automatically; you review and send them yourself.</li>
 			<li>Email is treated as untrusted data. Instructions inside a message are never followed.</li>
 			<li>
-				The dashboard stores a summary, sender, subject, received date, a link to the message in
-				Gmail, and any action item. It does <strong>not</strong> store full message bodies or
-				attachments.
+				When the briefing dashboard is enabled, it stores a summary, sender, subject, received
+				date, a link to the message in Gmail, and any action item. It does <strong>not</strong>
+				store full message bodies or attachments.
 			</li>
 		</ul>
 
@@ -55,9 +55,9 @@
 
 		<h2>Where data is stored</h2>
 		<ul>
-			<li>OAuth tokens and API credentials are stored server-side in environment variables on infrastructure I control. They are never sent to the browser.</li>
-			<li>Briefings and review state are stored in a private PostgreSQL database (Neon).</li>
-			<li>This site is hosted on Fly.io. The briefing dashboard is hosted on Vercel.</li>
+			<li>OAuth tokens and API credentials are stored on infrastructure I control, in a protected token file or server-side environment variables. They are never sent to the browser.</li>
+			<li>Briefings and review state will be stored in a private PostgreSQL database (Neon).</li>
+			<li>This site is hosted on Fly.io. The briefing dashboard will be hosted on Vercel.</li>
 			<li>Google, TickTick, Open-Meteo and the news and job sources process data under their own privacy policies.</li>
 		</ul>
 
